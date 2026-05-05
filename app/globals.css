@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #030711;
+  --surface: rgba(7, 14, 28, 0.74);
+  --surface-strong: rgba(10, 18, 33, 0.92);
+  --foreground: #edf4ff;
+  --muted: #97abc8;
+  --border: rgba(120, 184, 255, 0.16);
+  --blue-glow: rgba(47, 125, 246, 0.34);
+  --cyan-glow: rgba(67, 214, 255, 0.2);
+  --green-glow: rgba(124, 247, 200, 0.18);
+  --violet-glow: rgba(146, 118, 255, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(47, 125, 246, 0.2), transparent 24%),
+    radial-gradient(circle at 86% 14%, rgba(67, 214, 255, 0.14), transparent 20%),
+    radial-gradient(circle at 78% 42%, rgba(146, 118, 255, 0.1), transparent 18%),
+    radial-gradient(circle at 20% 82%, rgba(124, 247, 200, 0.08), transparent 18%),
+    linear-gradient(180deg, #02040a 0%, #050b16 42%, #030711 100%);
+  font-family: "Aptos", "Segoe UI Variable Text", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+a,
+button,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid rgba(124, 247, 200, 0.75);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #03111f;
+  background: rgba(124, 247, 200, 0.8);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Aptos Display", "Segoe UI Variable Display", "Segoe UI", sans-serif;
+    letter-spacing: -0.03em;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass-panel {
+    @apply border border-white/10 backdrop-blur-xl transition duration-300;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.03)),
+      linear-gradient(135deg, rgba(47, 125, 246, 0.05), rgba(67, 214, 255, 0.03) 42%, rgba(124, 247, 200, 0.025));
+    box-shadow:
+      0 0 0 1px rgba(88, 166, 255, 0.045),
+      0 18px 60px rgba(2, 7, 17, 0.56),
+      inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  }
+
+  .glass-panel:hover {
+    border-color: rgba(88, 166, 255, 0.18);
+    box-shadow:
+      0 0 0 1px rgba(88, 166, 255, 0.08),
+      0 22px 78px rgba(2, 7, 17, 0.64),
+      0 0 42px rgba(47, 125, 246, 0.08);
+  }
+
+  .section-heading {
+    @apply text-sm font-semibold uppercase tracking-[0.35em] text-cyan-300;
+  }
+
+  .section-title {
+    @apply mt-4 text-3xl font-semibold text-slate-50 sm:text-4xl;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-2xl text-base leading-7 text-slate-300/90;
+  }
+}
