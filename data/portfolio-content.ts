@@ -12,7 +12,7 @@ export const portfolioContent = {
     badgeLabel: "CYBERSECURITY PORTFOLIO",
     title: "Building Secure Web Apps, Cyber Tools & Real Business Systems",
     subtitle:
-      "I’m a Cybersecurity Undergraduate and SOC Analyst Intern who builds secure, practical web applications, client-ready systems, and cybersecurity-focused tools using modern full-stack technologies.",
+      "I’m a Junior Software Engineer and Cybersecurity Undergraduate who builds secure, practical web applications, client-ready systems, and cybersecurity-focused tools using modern full-stack technologies.",
     focus:
       "Secure Web Development • Application Security • SOC / Threat Monitoring • AI for Cybersecurity • Client-Ready Business Systems",
     status: "Available for Opportunities",
@@ -44,7 +44,7 @@ export const portfolioContent = {
       }
     ],
     stats: [
-      { label: "Current Role", value: "SOC Analyst Intern" },
+      { label: "Current Role", value: "Junior Software Engineer" },
       { label: "Client Work", value: "Real Client Project Delivered" },
       { label: "Maintenance", value: "Currently Maintaining" },
       { label: "Focus", value: "Secure Web Development Focus" }
@@ -83,16 +83,16 @@ export const portfolioContent = {
     description:
       "This section gives recruiters and clients a fast view of my background, current direction, and the kind of secure systems I want to build.",
     roleLine:
-      "Cybersecurity Undergraduate | SOC Analyst Intern | Cybersecurity-Focused Web Developer",
+      "Junior Software Engineer | Cybersecurity Undergraduate | Secure Web Developer",
     intro:
-      "I am Lakshan Perera, a Cybersecurity Undergraduate and SOC Analyst Intern focused on secure web development, application security, and practical business systems. I build real-world applications using modern full-stack technologies and apply a security-first mindset from planning to deployment.",
+      "I am Lakshan Perera, a Junior Software Engineer and Cybersecurity Undergraduate focused on secure web development, application security, and practical business systems. I build real-world applications using modern full-stack technologies and apply a security-first mindset from planning to deployment.",
     profileText:
       "My direction is centered on secure web application development, application security, SOC exposure, client-ready systems, and continuous growth through real-world building and cybersecurity learning.",
     profileImage: "/profile.png",
     status: "Available for Opportunities",
     qualities: [
       "BSc (Hons) Cybersecurity",
-      "SOC Analyst Intern",
+      "Junior Software Engineer",
       "Cybersecurity-Focused Web Developer",
       "Real Client Inventory System Delivered",
       "Currently Maintaining Client System",
@@ -108,9 +108,9 @@ export const portfolioContent = {
       },
       {
         title: "Internship",
-        value: "SOC Analyst Intern",
+        value: "Information Security Intern",
         detail:
-          "Gaining hands-on exposure to monitoring, triage, Linux workflows, SIEM concepts, and security operations thinking.",
+          "Completed at Sri Lanka Telecom (Jan - Jun 2026), covering security monitoring, SIEM, vulnerability assessment, and reporting.",
         accent: "green"
       },
       {
@@ -388,7 +388,7 @@ export const portfolioContent = {
           {
             title: "AI Report Analyzer Preview",
             note:
-              "Replace this with a safe preview showing report upload, extracted entities, framework mapping, and chatbot-style grounded responses.",
+              "Planned workflow: report upload, entity extraction, framework mapping, and grounded chatbot-style responses.",
             labels: ["Upload", "Risk Summary", "MITRE/NIST", "Chatbot"]
           }
         ],
@@ -432,7 +432,7 @@ export const portfolioContent = {
           {
             title: "Wazuh Lab Preview",
             note:
-              "Replace this with a safe screenshot of dashboards, alerts, or lab setup details without exposing sensitive addresses or credentials.",
+              "Lab setup covering dashboards, alerts, and monitoring workflows. Screenshots are not shown publicly.",
             labels: ["Wazuh", "Alerts", "Monitoring"]
           }
         ],
@@ -476,7 +476,7 @@ export const portfolioContent = {
           {
             title: "Secure Authentication Preview",
             note:
-              "Replace this with a safe preview of the authentication flow, login UI, or API testing without exposing credentials.",
+              "Covers the registration and login flow, token handling, and API testing.",
             labels: ["Login", "Registration", "JWT", "Security"]
           }
         ],
@@ -568,11 +568,27 @@ export const portfolioContent = {
         icon: "book"
       },
       {
-        role: "SOC Analyst Internship",
-        organization: "Sri Lanka Telecom - CSOC",
-        period: "2024 - Present",
+        role: "Junior Software Engineer",
+        organization: "Rajeeda Holdings (PVT) LTD",
+        period: "Oct 2026 - Present",
         summary:
-          "Gaining practical exposure to SOC workflows, SIEM concepts, Linux usage, monitoring, and alert-oriented thinking.",
+          "Developing business reports with JasperReports and Jaspersoft Studio, and working with MariaDB databases and SQL.",
+        icon: "project"
+      },
+      {
+        role: "Software System Development & Support, CCTV Operations",
+        organization: "Eagle Eyes CCTV Solutions (PVT) LTD",
+        period: "Sep 2024 - Nov 2026",
+        summary:
+          "Built and maintained features for a live workforce management system using PHP, JavaScript, and MySQL/MariaDB, covering attendance, scheduling, payroll, and approvals.",
+        icon: "project"
+      },
+      {
+        role: "Information Security Intern",
+        organization: "Sri Lanka Telecom PLC - Information Security Division",
+        period: "Jan 2026 - Jun 2026",
+        summary:
+          "Worked with security monitoring, SIEM, vulnerability assessment, documentation, and remediation follow-up.",
         icon: "shield"
       },
       {

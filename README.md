@@ -4,7 +4,7 @@ A professional cybersecurity-focused portfolio website built to present secure w
 
 ## Overview
 
-This project is a modern personal portfolio for Lakshan Perera, a Cybersecurity Undergraduate and SOC Analyst Intern. It is designed to support job applications, recruiter review, freelance opportunities, and professional networking.
+This project is a modern personal portfolio for Lakshan Perera, a Junior Software Engineer and Cybersecurity Undergraduate. It is designed to support job applications, recruiter review, freelance opportunities, and professional networking.
 
 The site focuses on:
 

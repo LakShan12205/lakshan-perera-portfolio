@@ -29,7 +29,7 @@ type HeroProps = {
 };
 
 const roleLine =
-  "Cybersecurity Undergraduate | SOC Analyst Intern | Cybersecurity-Focused Web Developer";
+  "Junior Software Engineer | Cybersecurity Undergraduate | Secure Web Developer";
 
 const dashboardItems = [
   { label: "Secure Build Mode", value: "Active", tone: "cyan" },
